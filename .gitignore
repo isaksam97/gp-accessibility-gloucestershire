@@ -1,0 +1,4 @@
+data/
+__pycache__/
+*.pyc
+example_accessibility_map.png
